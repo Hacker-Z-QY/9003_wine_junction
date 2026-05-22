@@ -1,0 +1,19 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.claude/
+
+# === Wine Junction 项目自定义忽略 ===
+# 本地 API Key / 密钥配置 —— 绝不上传
+apikey.properties
+# Firebase 配置文件 —— 由 Module 3 队友本地添加，不进 Git
+google-services.json
+# 构建产物
+*.apk

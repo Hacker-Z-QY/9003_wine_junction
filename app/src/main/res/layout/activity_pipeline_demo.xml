@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Demo capture screen: camera preview on top, two recognition buttons below. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/wine_cream">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/btn_capture"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Local (Layer 1/2)"
+        android:textAllCaps="false" />
+
+    <Button
+        android:id="@+id/btn_capture_ai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="AI (Gemini)"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/wine_accent"
+        android:textColor="@color/white" />
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_margin="8dp"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:gravity="center"
+        android:text="Point at a wine label, then tap Local or AI"
+        android:textColor="@color/wine_ink_soft"
+        android:textSize="14sp" />
+
+</LinearLayout>

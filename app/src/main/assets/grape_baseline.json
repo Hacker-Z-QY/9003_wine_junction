@@ -1,0 +1,50 @@
+{
+  "Shiraz": {
+    "wineType": "RedWine",
+    "structure": {
+      "fruitiness": 8,
+      "tannin": 7,
+      "acidity": 5,
+      "body": 8,
+      "sweetness": 3,
+      "oak": 6
+    },
+    "flavorKeywords": [
+      "blackcurrant",
+      "black pepper",
+      "black cherry"
+    ]
+  },
+  "Cabernet Sauvignon": {
+    "wineType": "RedWine",
+    "structure": {
+      "fruitiness": 7,
+      "tannin": 8,
+      "acidity": 6,
+      "body": 7,
+      "sweetness": 3,
+      "oak": 7
+    },
+    "flavorKeywords": [
+      "blackcurrant",
+      "cedar",
+      "black cherry"
+    ]
+  },
+  "Chardonnay": {
+    "wineType": "WhiteWine",
+    "structure": {
+      "fruitiness": 6,
+      "tannin": 1,
+      "acidity": 7,
+      "body": 6,
+      "sweetness": 3,
+      "oak": 4
+    },
+    "flavorKeywords": [
+      "lemon",
+      "green apple",
+      "pear"
+    ]
+  }
+}

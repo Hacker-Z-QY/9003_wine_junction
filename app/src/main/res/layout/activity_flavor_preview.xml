@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Preview screen for the two custom flavour views. Demo branch only. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wine_cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tv_sample_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sample"
+            android:textColor="@color/wine_ink"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Taste Hexagon (6 dimensions, 0-10)"
+            android:textColor="@color/wine_ink_soft"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <com.example.a9003_wine_junction.ui.view.FlavorRadarView
+            android:id="@+id/radar"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WSET Aroma Wheel (qualitative reference)"
+            android:textColor="@color/wine_ink_soft"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <com.example.a9003_wine_junction.ui.view.FlavorWheelView
+            android:id="@+id/wheel"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btn_next_sample"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Next sample"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/wine_accent"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>

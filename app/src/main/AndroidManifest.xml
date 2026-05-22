@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme._9003_wine_junction">
+
+        <activity android:name=".ui.ScanActivity" />
+        <activity android:name=".ui.ResultActivity" />
+
+        <!-- demo/presentation branch only: PipelineDemoActivity is the launcher
+             (capture -> OCR -> Gemini -> graphical result). Revert before merge. -->
+        <activity
+            android:name=".demo.PipelineDemoActivity"
+            android:exported="true"
+            android:label="Wine Junction Demo"
+            android:theme="@style/Theme._9003_wine_junction">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".demo.DemoResultActivity" />
+        <activity android:name=".demo.FlavorAdjustmentActivity" />
+        <activity android:name=".demo.RecommendationActivity" />
+        <activity android:name=".ui.view.FlavorViewPreviewActivity" />
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme._9003_wine_junction" />
+    </application>
+
+</manifest>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF8F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wine Result"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#3A1F1F"
+            android:gravity="center"
+            android:layout_marginTop="40dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Demo Barossa Shiraz"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#3A1F1F"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Region: Barossa Valley&#10;Grape: Shiraz&#10;Vintage: 2021&#10;Trust Level: CURATED ★★★★★"
+            android:textSize="16sp"
+            android:textColor="#4A3333"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Flavor Profile"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#3A1F1F"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fruit: 8 / 10&#10;Tannin: 7 / 10&#10;Body: 8 / 10&#10;Acidity: 5 / 10&#10;Sweetness: 3 / 10&#10;Alcohol: 8 / 10"
+            android:textSize="16sp"
+            android:textColor="#4A3333"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Top 3 Similar Wines"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#3A1F1F"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Demo McLaren Vale Shiraz&#10;2. Coonawarra Cabernet Sauvignon&#10;3. Yarra Valley Chardonnay"
+            android:textSize="16sp"
+            android:textColor="#4A3333"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="32dp" />
+
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OCR Raw Text"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#3A1F1F"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tv_ocr_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Waiting for OCR result..."
+            android:textSize="15sp"
+            android:textColor="#4A3333"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btn_back_home"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Back to Home"
+            android:textAllCaps="false"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

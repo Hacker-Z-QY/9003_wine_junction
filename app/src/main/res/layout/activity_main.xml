@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFF8F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wine Junction"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#3A1F1F"
+        android:gravity="center"
+        android:layout_marginTop="56dp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Scan a wine label, understand the bottle, and find your next wine."
+        android:textSize="15sp"
+        android:textColor="#6E4A4A"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btn_scan"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Scan Wine Label"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Recent scans"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#3A1F1F"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="• Demo Barossa Shiraz&#10;• Demo McLaren Vale Shiraz&#10;• Yarra Valley Chardonnay"
+        android:textSize="16sp"
+        android:textColor="#4A3333"
+        android:lineSpacingExtra="8dp" />
+
+</LinearLayout>
