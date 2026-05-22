@@ -1,0 +1,147 @@
+{
+  "Barossa Valley": {
+    "Shiraz": {
+      "structureDelta": {
+        "fruitiness": 1,
+        "tannin": 0,
+        "acidity": 0,
+        "body": 1,
+        "sweetness": 1,
+        "oak": 1
+      },
+      "flavorKeywords": [
+        "chocolate",
+        "mocha",
+        "licorice",
+        "dried fruit",
+        "black cherry",
+        "blackcurrant",
+        "vanilla"
+      ]
+    }
+  },
+  "McLaren Vale": {
+    "Shiraz": {
+      "structureDelta": {
+        "fruitiness": 1,
+        "tannin": -1,
+        "acidity": 1,
+        "body": 0,
+        "sweetness": 0,
+        "oak": -1
+      },
+      "flavorKeywords": [
+        "blueberry",
+        "violet",
+        "smoky",
+        "black cherry",
+        "blackcurrant",
+        "sea breeze",
+        "mineral"
+      ]
+    }
+  },
+  "Hunter Valley": {
+    "Shiraz": {
+      "structureDelta": {
+        "fruitiness": -1,
+        "tannin": -2,
+        "acidity": 2,
+        "body": -2,
+        "sweetness": -1,
+        "oak": -1
+      },
+      "flavorKeywords": [
+        "leather",
+        "earth",
+        "black cherry",
+        "blackcurrant",
+        "smoky",
+        "wet leaves",
+        "spice"
+      ]
+    }
+  },
+  "Coonawarra": {
+    "Cabernet Sauvignon": {
+      "structureDelta": {
+        "fruitiness": 0,
+        "tannin": 0,
+        "acidity": 1,
+        "body": 1,
+        "sweetness": -1,
+        "oak": 0
+      },
+      "flavorKeywords": [
+        "blackcurrant",
+        "mint",
+        "eucalyptus",
+        "cedar",
+        "bay leaf",
+        "black cherry",
+        "graphite"
+      ]
+    }
+  },
+  "Margaret River": {
+    "Cabernet Sauvignon": {
+      "structureDelta": {
+        "fruitiness": 0,
+        "tannin": 0,
+        "acidity": 0,
+        "body": 0,
+        "sweetness": 0,
+        "oak": 0
+      },
+      "flavorKeywords": [
+        "blackcurrant",
+        "cedar",
+        "tobacco",
+        "black cherry",
+        "violet",
+        "green pepper",
+        "mineral"
+      ]
+    },
+    "Chardonnay": {
+      "structureDelta": {
+        "fruitiness": 1,
+        "tannin": 0,
+        "acidity": -1,
+        "body": 1,
+        "sweetness": 0,
+        "oak": 1
+      },
+      "flavorKeywords": [
+        "peach",
+        "pineapple",
+        "toast",
+        "butter",
+        "vanilla",
+        "mineral",
+        "grapefruit"
+      ]
+    }
+  },
+  "Yarra Valley": {
+    "Chardonnay": {
+      "structureDelta": {
+        "fruitiness": 0,
+        "tannin": 0,
+        "acidity": 1,
+        "body": -1,
+        "sweetness": 0,
+        "oak": -1
+      },
+      "flavorKeywords": [
+        "lemon",
+        "green apple",
+        "pear",
+        "mineral",
+        "nuts",
+        "smoky",
+        "white flower"
+      ]
+    }
+  }
+}

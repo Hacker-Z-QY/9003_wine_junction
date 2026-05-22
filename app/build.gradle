@@ -1,0 +1,86 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+// Reads the project-root apikey.properties (ignored by .gitignore, never committed).
+// At build time the key is injected into BuildConfig and read in Java code via
+// BuildConfig.GEMINI_API_KEY. When the file is absent it falls back to an empty
+// string, so a fresh clone / CI environment still compiles.
+def apikeyPropsFile = rootProject.file("apikey.properties")
+def apikeyProps = new Properties()
+if (apikeyPropsFile.exists()) {
+    apikeyProps.load(new FileInputStream(apikeyPropsFile))
+}
+def geminiApiKey = apikeyProps.getProperty("GEMINI_API_KEY", "")
+// Separate key dedicated to Gemini-as-OCR (see GeminiOcrService).
+// Fallback to GEMINI_API_KEY if OCR key is not explicitly provided.
+def geminiOcrKey = apikeyProps.getProperty("GEMINI_OCR_API_KEY", geminiApiKey)
+
+android {
+    namespace 'com.example.a9003_wine_junction'
+    compileSdk {
+        version = release(36) {
+            minorApiLevel = 1
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.example.a9003_wine_junction"
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        // Exposes the local keys to Java code as BuildConfig fields.
+        buildConfigField "String", "GEMINI_API_KEY", "\"${geminiApiKey}\""
+        buildConfigField "String", "GEMINI_OCR_API_KEY", "\"${geminiOcrKey}\""
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+}
+
+dependencies {
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity.ktx
+    implementation libs.constraintlayout
+
+    // === Module 1: Scanner -- CameraX (camera preview and capture) ===
+    implementation 'androidx.camera:camera-core:1.6.1'
+    implementation 'androidx.camera:camera-camera2:1.6.1'
+    implementation 'androidx.camera:camera-lifecycle:1.6.1'
+    implementation 'androidx.camera:camera-view:1.6.1'
+
+    // === Module 1: Scanner -- ML Kit text recognition (OCR) ===
+    implementation "com.google.guava:guava:31.1-android"
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+
+    // === Module 3: AI -- Gemini Developer API over plain HTTP (gemini-2.5-flash) ===
+    // We call the REST generateContent endpoint directly with OkHttp instead of the
+    // Firebase AI Logic SDK: the key is injected via BuildConfig.GEMINI_API_KEY
+    // (apikey.properties), so no Firebase project / google-services.json is needed.
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+
+    // === Module 2: Data -- Gson for JSON parsing of assets/*.json ===
+    implementation 'com.google.code.gson:gson:2.11.0'
+
+    // === Unit testing ===
+    testImplementation libs.junit
+    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.ext.junit
+}

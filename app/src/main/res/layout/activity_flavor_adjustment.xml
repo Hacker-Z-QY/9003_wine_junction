@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/wine_cream">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Adjust Flavor"
+            android:textColor="@color/wine_ink"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Fruitiness -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fruitiness"
+            android:textColor="@color/wine_ink"
+            android:textSize="16sp" />
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_fruit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:valueFrom="0"
+            android:valueTo="10"
+            android:stepSize="1"
+            app:thumbColor="@color/wine_accent"
+            app:trackColorActive="@color/wine_accent" />
+
+        <!-- Tannin -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tannin"
+            android:textColor="@color/wine_ink"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp" />
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_tannin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:valueFrom="0"
+            android:valueTo="10"
+            android:stepSize="1"
+            app:thumbColor="@color/wine_accent"
+            app:trackColorActive="@color/wine_accent" />
+
+        <!-- Acidity -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Acidity"
+            android:textColor="@color/wine_ink"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp" />
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_acidity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:valueFrom="0"
+            android:valueTo="10"
+            android:stepSize="1"
+            app:thumbColor="@color/wine_accent"
+            app:trackColorActive="@color/wine_accent" />
+
+        <!-- Body -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Body"
+            android:textColor="@color/wine_ink"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp" />
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:valueFrom="0"
+            android:valueTo="10"
+            android:stepSize="1"
+            app:thumbColor="@color/wine_accent"
+            app:trackColorActive="@color/wine_accent" />
+
+        <!-- Sweetness -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sweetness"
+            android:textColor="@color/wine_ink"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp" />
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_sweetness"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:valueFrom="0"
+            android:valueTo="10"
+            android:stepSize="1"
+            app:thumbColor="@color/wine_accent"
+            app:trackColorActive="@color/wine_accent" />
+
+        <!-- Oak -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Oak"
+            android:textColor="@color/wine_ink"
+            android:textSize="16sp"
+            android:layout_marginTop="16dp" />
+        <com.google.android.material.slider.Slider
+            android:id="@+id/slider_oak"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:valueFrom="0"
+            android:valueTo="10"
+            android:stepSize="1"
+            app:thumbColor="@color/wine_accent"
+            app:trackColorActive="@color/wine_accent" />
+
+        <Button
+            android:id="@+id/btn_do_adjust"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Adjust"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/wine_accent"
+            android:textColor="@color/white"
+            android:layout_marginTop="32dp" />
+
+        <Button
+            android:id="@+id/btn_back"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/wine_ink_soft"
+            android:textColor="@color/white"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>

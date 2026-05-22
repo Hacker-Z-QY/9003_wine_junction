@@ -1,0 +1,219 @@
+{
+  "_meta": {
+    "description": "Curated wine library (Layer 1 exact-match source). DRAFT v0 -- for Kevin's review.",
+    "schemaVersion": 1,
+    "trustLevelDefault": "CURATED"
+  },
+  "wines": [
+    {
+      "id": "shiraz-penfolds-grange-2018",
+      "name": "Penfolds Grange",
+      "producer": "Penfolds",
+      "region": "Barossa Valley",
+      "vintage": 2018,
+      "grapeVariety": "Shiraz",
+      "flavorProfile": {
+        "fruitiness": 9,
+        "tannin": 9,
+        "acidity": 6,
+        "body": 10,
+        "sweetness": 4,
+        "oak": 9
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "blackcurrant",
+        "dark chocolate",
+        "mocha",
+        "licorice",
+        "vanilla",
+        "leather"
+      ],
+      "tastingNote": "Iconic Australian Shiraz. Massive structure, dense black fruit, heavy oak influence; designed for long ageing."
+    },
+    {
+      "id": "shiraz-darenberg-dead-arm-2019",
+      "name": "The Dead Arm Shiraz",
+      "producer": "d'Arenberg",
+      "region": "McLaren Vale",
+      "vintage": 2019,
+      "grapeVariety": "Shiraz",
+      "flavorProfile": {
+        "fruitiness": 9,
+        "tannin": 7,
+        "acidity": 6,
+        "body": 9,
+        "sweetness": 4,
+        "oak": 6
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "blueberry",
+        "blackcurrant",
+        "violet",
+        "smoky",
+        "black cherry",
+        "mineral",
+        "sea breeze"
+      ],
+      "tastingNote": "McLaren Vale flagship Shiraz. Vibrant dark fruit, maritime freshness, savoury smoky edge."
+    },
+    {
+      "id": "shiraz-tyrrells-vat9-2017",
+      "name": "Vat 9 Shiraz",
+      "producer": "Tyrrell's",
+      "region": "Hunter Valley",
+      "vintage": 2017,
+      "grapeVariety": "Shiraz",
+      "flavorProfile": {
+        "fruitiness": 6,
+        "tannin": 5,
+        "acidity": 7,
+        "body": 6,
+        "sweetness": 2,
+        "oak": 5
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "leather",
+        "earth",
+        "black cherry",
+        "spice",
+        "smoky",
+        "wet leaves"
+      ],
+      "tastingNote": "Classic Hunter Valley Shiraz. Lean, earthy, savoury -- a deliberately restrained style with high acidity."
+    },
+    {
+      "id": "shiraz-yalumba-octavius-2018",
+      "name": "Octavius Old Vine Shiraz",
+      "producer": "Yalumba",
+      "region": "Barossa Valley",
+      "vintage": 2018,
+      "grapeVariety": "Shiraz",
+      "flavorProfile": {
+        "fruitiness": 9,
+        "tannin": 8,
+        "acidity": 5,
+        "body": 9,
+        "sweetness": 5,
+        "oak": 8
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "dried fruit",
+        "chocolate",
+        "vanilla",
+        "blackcurrant",
+        "licorice",
+        "mocha"
+      ],
+      "tastingNote": "Barossa old-vine Shiraz aged in American oak octaves. Rich, plush, sweet-fruited."
+    },
+    {
+      "id": "cabernet-wynns-black-label-2019",
+      "name": "Black Label Cabernet Sauvignon",
+      "producer": "Wynns Coonawarra Estate",
+      "region": "Coonawarra",
+      "vintage": 2019,
+      "grapeVariety": "Cabernet Sauvignon",
+      "flavorProfile": {
+        "fruitiness": 7,
+        "tannin": 8,
+        "acidity": 7,
+        "body": 8,
+        "sweetness": 2,
+        "oak": 7
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "blackcurrant",
+        "mint",
+        "eucalyptus",
+        "cedar",
+        "graphite",
+        "bay leaf"
+      ],
+      "tastingNote": "Coonawarra benchmark Cabernet. Cool-climate herbal lift over firm structure."
+    },
+    {
+      "id": "cabernet-cape-mentelle-2018",
+      "name": "Cabernet Sauvignon",
+      "producer": "Cape Mentelle",
+      "region": "Margaret River",
+      "vintage": 2018,
+      "grapeVariety": "Cabernet Sauvignon",
+      "flavorProfile": {
+        "fruitiness": 7,
+        "tannin": 8,
+        "acidity": 6,
+        "body": 7,
+        "sweetness": 3,
+        "oak": 7
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "blackcurrant",
+        "cedar",
+        "tobacco",
+        "violet",
+        "green pepper",
+        "mineral"
+      ],
+      "tastingNote": "Margaret River Cabernet. Refined, Bordeaux-like, with herbal and mineral nuances."
+    },
+    {
+      "id": "chardonnay-leeuwin-art-series-2020",
+      "name": "Art Series Chardonnay",
+      "producer": "Leeuwin Estate",
+      "region": "Margaret River",
+      "vintage": 2020,
+      "grapeVariety": "Chardonnay",
+      "flavorProfile": {
+        "fruitiness": 7,
+        "tannin": 1,
+        "acidity": 6,
+        "body": 7,
+        "sweetness": 3,
+        "oak": 6
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "peach",
+        "pineapple",
+        "toast",
+        "butter",
+        "vanilla",
+        "mineral",
+        "grapefruit"
+      ],
+      "tastingNote": "Iconic Margaret River Chardonnay. Rich stone fruit, ripe tropical notes, refined oak."
+    },
+    {
+      "id": "chardonnay-giant-steps-yarra-2021",
+      "name": "Yarra Valley Chardonnay",
+      "producer": "Giant Steps",
+      "region": "Yarra Valley",
+      "vintage": 2021,
+      "grapeVariety": "Chardonnay",
+      "flavorProfile": {
+        "fruitiness": 6,
+        "tannin": 1,
+        "acidity": 8,
+        "body": 5,
+        "sweetness": 3,
+        "oak": 3
+      },
+      "trustLevel": "CURATED",
+      "flavorKeywords": [
+        "lemon",
+        "green apple",
+        "pear",
+        "mineral",
+        "white flower",
+        "nuts"
+      ],
+      "tastingNote": "Cool-climate Yarra Chardonnay. Crisp, citrus-driven, restrained oak, mineral finish."
+    }
+  ]
+}

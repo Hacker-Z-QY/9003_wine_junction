@@ -1,0 +1,212 @@
+{
+  "_meta": {
+    "description": "Exploratory wine database for flavor adjustment recommendations.",
+    "schemaVersion": 1
+  },
+  "wines": [
+    {
+      "id": "exploratory-shiraz-1",
+      "name": "Bold Barossa Shiraz",
+      "producer": "Exploratory Winery",
+      "region": "Barossa Valley",
+      "vintage": 2020,
+      "grapeVariety": "Shiraz",
+      "flavorProfile": {
+        "fruitiness": 10,
+        "tannin": 8,
+        "acidity": 5,
+        "body": 9,
+        "sweetness": 3,
+        "oak": 8
+      },
+      "tastingNote": "A very bold and fruity Shiraz with strong oak presence."
+    },
+    {
+      "id": "exploratory-cab-1",
+      "name": "Elegant Coonawarra Cabernet",
+      "producer": "Vineyard X",
+      "region": "Coonawarra",
+      "vintage": 2019,
+      "grapeVariety": "Cabernet Sauvignon",
+      "flavorProfile": {
+        "fruitiness": 7,
+        "tannin": 9,
+        "acidity": 7,
+        "body": 8,
+        "sweetness": 1,
+        "oak": 6
+      },
+      "tastingNote": "Classic structured Cabernet with high tannin and acidity."
+    },
+    {
+      "id": "exploratory-chard-1",
+      "name": "Buttery Yarra Chardonnay",
+      "producer": "Cool Climate Estates",
+      "region": "Yarra Valley",
+      "vintage": 2021,
+      "grapeVariety": "Chardonnay",
+      "flavorProfile": {
+        "fruitiness": 6,
+        "tannin": 1,
+        "acidity": 7,
+        "body": 6,
+        "sweetness": 2,
+        "oak": 7
+      },
+      "tastingNote": "Rich, buttery Chardonnay with significant oak influence."
+    },
+    {
+      "id": "exploratory-sweet-1",
+      "name": "Sweet Late Harvest Riesling",
+      "producer": "Sun Kissed",
+      "region": "Eden Valley",
+      "vintage": 2022,
+      "grapeVariety": "Riesling",
+      "flavorProfile": {
+        "fruitiness": 9,
+        "tannin": 0,
+        "acidity": 8,
+        "body": 4,
+        "sweetness": 10,
+        "oak": 0
+      },
+      "tastingNote": "Extremely sweet and acidic dessert wine."
+    },
+    {
+      "id": "exploratory-tannic-1",
+      "name": "Tannic Beast",
+      "producer": "Monster Vines",
+      "region": "Heathcote",
+      "vintage": 2018,
+      "grapeVariety": "Shiraz",
+      "flavorProfile": {
+        "fruitiness": 5,
+        "tannin": 10,
+        "acidity": 5,
+        "body": 8,
+        "sweetness": 1,
+        "oak": 5
+      },
+      "tastingNote": "Focuses on extreme tannin and structure."
+    },
+    {
+      "id": "exploratory-pinot-1",
+      "name": "Light Mornington Pinot Noir",
+      "producer": "Coastal Vines",
+      "region": "Mornington Peninsula",
+      "vintage": 2022,
+      "grapeVariety": "Pinot Noir",
+      "flavorProfile": {
+        "fruitiness": 8,
+        "tannin": 3,
+        "acidity": 8,
+        "body": 4,
+        "sweetness": 1,
+        "oak": 3
+      },
+      "tastingNote": "Light-bodied, high acidity, and packed with red fruit flavors."
+    },
+    {
+      "id": "exploratory-sauv-1",
+      "name": "Zesty Marlborough Sauvignon Blanc",
+      "producer": "Green Valley",
+      "region": "Marlborough",
+      "vintage": 2023,
+      "grapeVariety": "Sauvignon Blanc",
+      "flavorProfile": {
+        "fruitiness": 7,
+        "tannin": 0,
+        "acidity": 10,
+        "body": 3,
+        "sweetness": 1,
+        "oak": 0
+      },
+      "tastingNote": "Extremely crisp and zesty with intense citrus and tropical notes."
+    },
+    {
+      "id": "exploratory-merlot-1",
+      "name": "Smooth Riverland Merlot",
+      "producer": "Sun Valley",
+      "region": "Riverland",
+      "vintage": 2021,
+      "grapeVariety": "Merlot",
+      "flavorProfile": {
+        "fruitiness": 7,
+        "tannin": 5,
+        "acidity": 5,
+        "body": 6,
+        "sweetness": 2,
+        "oak": 4
+      },
+      "tastingNote": "Easy-drinking, smooth Merlot with soft tannins and plum flavors."
+    },
+    {
+      "id": "exploratory-grigio-1",
+      "name": "Crisp King Valley Pinot Grigio",
+      "producer": "Alpine Estates",
+      "region": "King Valley",
+      "vintage": 2023,
+      "grapeVariety": "Pinot Grigio",
+      "flavorProfile": {
+        "fruitiness": 5,
+        "tannin": 0,
+        "acidity": 8,
+        "body": 3,
+        "sweetness": 1,
+        "oak": 0
+      },
+      "tastingNote": "Very light and refreshing with a clean, acidic finish."
+    },
+    {
+      "id": "exploratory-syrah-1",
+      "name": "Peppery Northern Rhone Syrah",
+      "producer": "Old World Vines",
+      "region": "Northern Rhone",
+      "vintage": 2019,
+      "grapeVariety": "Syrah",
+      "flavorProfile": {
+        "fruitiness": 6,
+        "tannin": 8,
+        "acidity": 7,
+        "body": 7,
+        "sweetness": 1,
+        "oak": 6
+      },
+      "tastingNote": "Structured Syrah with prominent pepper and savory spice notes."
+    },
+    {
+      "id": "exploratory-rich-chard-1",
+      "name": "Rich Margaret River Chardonnay",
+      "producer": "Oceanic Estates",
+      "region": "Margaret River",
+      "vintage": 2021,
+      "grapeVariety": "Chardonnay",
+      "flavorProfile": {
+        "fruitiness": 6,
+        "tannin": 1,
+        "acidity": 6,
+        "body": 8,
+        "sweetness": 2,
+        "oak": 9
+      },
+      "tastingNote": "Full-bodied and creamy with heavy oak and stone fruit characters."
+    },
+    {
+      "id": "exploratory-dry-riesling-1",
+      "name": "Mineral Clare Valley Riesling",
+      "producer": "Stony Ground",
+      "region": "Clare Valley",
+      "vintage": 2022,
+      "grapeVariety": "Riesling",
+      "flavorProfile": {
+        "fruitiness": 6,
+        "tannin": 0,
+        "acidity": 9,
+        "body": 3,
+        "sweetness": 1,
+        "oak": 0
+      },
+      "tastingNote": "Bone-dry, high acidity, and distinct mineral character."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/wine_cream"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/recommendation_title"
+        android:textColor="@color/wine_ink"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/recommendation_desc"
+        android:textColor="@color/wine_ink_soft"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tv_recommended_wine"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wine Name"
+        android:textColor="@color/wine_accent"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="48dp" />
+
+    <Button
+        android:id="@+id/btn_back_to_result"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/btn_back_to_result"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/wine_accent"
+        android:textColor="@color/white" />
+
+</LinearLayout>
